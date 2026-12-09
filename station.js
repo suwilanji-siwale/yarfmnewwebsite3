@@ -342,7 +342,7 @@ const station = {
       "Vibe: Bubbly & Calm (Supergirl)"
     ],
      [
-      "Sheena Katema,
+      "Sheena Katema",
       "Marketing Executive",
       "8",
       "Vibe: Nonchalant (invisible woman"
