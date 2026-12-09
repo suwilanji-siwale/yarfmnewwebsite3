@@ -275,12 +275,20 @@ const station = {
       "Vibe: Human Calculator (Scrooge McDuck)",
       
     ],
+     [
+      "Ennie Kishiki",
+      "Head Newsroom",
+      "7",
+      "Vibe: Warm and Calm (Lois Lane)",
+      
+    ],
     [
       "Frazy",
       "Programs Manager / Presenter",
       "12",
       "Vibe: Geek 🤓 (Ironman)"
     ],
+    
     [
       "Brie",
       "Presenter",
@@ -302,13 +310,7 @@ const station = {
       
     ],
    
-    [
-      "Ennie Kishiki",
-      "News Editor",
-      "7",
-      "Vibe: Warm and Calm (Lois Lane)",
-      
-    ],
+   
     [
       "Manzi Simfukwe",
       "Journalist",
@@ -323,21 +325,27 @@ const station = {
     ],
     [
       "Veronica Chilufya",
-      "Journalist",
-      "8",
+      "Journalist/Presenter",
+      "5",
       "Vibe: Fashion & Work Focus (Shuri)"
     ],
     [
       "Deborah Mboji",
       "Admin Assistant ",
-      "3",
+      "13",
       "Vibe: Cool Organizer (Captain Marvel)"
     ],
     [
       "Miriam Mutanda Tembo",
       "Office Assistant ",
-      "5",
+      "3",
       "Vibe: Bubbly & Calm (Supergirl)"
+    ],
+     [
+      "Sheena Katema,
+      "Marketing Executive",
+      "8",
+      "Vibe: Nonchalant (invisible woman"
     ]
   ],
   "gallery": {
