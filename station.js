@@ -2,31 +2,31 @@ const station = {
   "schedule": {
     "Monday": [
       {
-        "title": "Big Bang Breakfast Show",
+        "title": "YAR FM Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": "Chipo",
-        "image": "bfs.webp"
+        "host": "Chipo & Onika",
+        "image": null
       },
       {
-        "title": "Frazy Show",
+        "title": "Kopala Showdown",
         "start": "10:00",
         "end": "14:00",
-        "host": "Frazy",
-        "image": "frazy-show.jpg"
+        "host": "Brie",
+        "image": null
       },
       {
-        "title": "Afroshowdown",
+        "title": "YAR FM Drive",
         "start": "14:00",
         "end": "18:00",
-        "host": "Brie",
-        "image": "brie-afro.jpg"
+        "host": "Frazy & Tina",
+        "image": null
       },
       {
-        "title": "Vintage",
+        "title": "Radio After Sunset",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Duke",
         "image": null
       },
       {
@@ -39,31 +39,31 @@ const station = {
     ],
     "Tuesday": [
       {
-        "title": "Big Bang Breakfast Show",
+        "title": "YAR FM Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": "Chipo",
-        "image": "bfs.webp"
+        "host": "Chipo & Onika",
+        "image": null
       },
       {
-        "title": "Frazy Show",
+        "title": "Kopala Showdown",
         "start": "10:00",
         "end": "14:00",
-        "host": "Frazy",
-        "image": "frazy-show.jpg"
+        "host": "Brie",
+        "image": null
       },
       {
-        "title": "Afroshowdown",
+        "title": "YAR FM Drive",
         "start": "14:00",
         "end": "18:00",
-        "host": "Brie",
-        "image": "brie-afro.jpg"
+        "host": "Frazy & Tina",
+        "image": null
       },
       {
-        "title": "Vintage",
+        "title": "Radio After Sunset",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Mike",
         "image": null
       },
       {
@@ -76,31 +76,31 @@ const station = {
     ],
     "Wednesday": [
       {
-        "title": "Big Bang Breakfast Show",
+        "title": "YAR FM Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": "Chipo",
-        "image": "bfs.webp"
+        "host": "Chipo & Onika",
+        "image": null
       },
       {
-        "title": "Ifimbusa Show",
+        "title": "Kopala Showdown",
         "start": "10:00",
         "end": "14:00",
-        "host": "Ernie",
-        "image": "ifimbusa.jpg"
+        "host": "Brie",
+        "image": null
       },
       {
-        "title": "Afroshowdown",
+        "title": "YAR FM Drive",
         "start": "14:00",
         "end": "18:00",
-        "host": "Brie",
-        "image": "brie-afro.jpg"
+        "host": "Frazy & Tina",
+        "image": null
       },
       {
-        "title": "Vintage",
+        "title": "Radio After Sunset",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Duke",
         "image": null
       },
       {
@@ -113,31 +113,31 @@ const station = {
     ],
     "Thursday": [
       {
-        "title": "Big Bang Breakfast Show",
+        "title": "YAR FM Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": "Chipo",
-        "image": "bfs.webp"
+        "host": "Chipo & Onika",
+        "image": null
       },
       {
-        "title": "Frazy Show",
+        "title": "Kopala Showdown",
         "start": "10:00",
         "end": "14:00",
-        "host": "Frazy",
-        "image": "frazy-show.jpg"
+        "host": "Brie",
+        "image": null
       },
       {
-        "title": "Afroshowdown",
+        "title": "YAR FM Drive",
         "start": "14:00",
         "end": "18:00",
-        "host": "Brie",
-        "image": "brie-afro.jpg"
+        "host": "Frazy & Tina",
+        "image": null
       },
       {
         "title": "Vintage",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Mike",
         "image": null
       },
       {
@@ -150,25 +150,25 @@ const station = {
     ],
     "Friday": [
       {
-        "title": "Big Bang Breakfast Show",
+        "title": "YAR FM Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": "Chipo",
-        "image": "bfs.webp"
+        "host": "Chipo & Onika",
+        "image": null
       },
       {
-        "title": "Frazy Show",
+        "title": "Kopala Showdown",
         "start": "10:00",
         "end": "14:00",
-        "host": "Frazy",
-        "image": "frazy-show.jpg"
+        "host": "Brie",
+        "image": null
       },
       {
-        "title": "Afroshowdown",
+        "title": "YAR FM Drive",
         "start": "14:00",
         "end": "18:00",
-        "host": "Brie",
-        "image": "brie-afro.jpg"
+        "host": "Frazy & Tina",
+        "image": null
       },
       {
         "title": "DJ Burnout",
@@ -190,28 +190,28 @@ const station = {
         "title": "Shock Breakfast Show",
         "start": "06:00",
         "end": "10:00",
-        "host": null,
+        "host": "Duke",
         "image": null
       },
       {
-        "title": "Pick Mic",
+        "title": "The Saturday Show",
         "start": "10:00",
         "end": "14:00",
-        "host": "Brie",
-        "image": "pink-mic.jpg"
+        "host": "Mike",
+        "image": null
       },
       {
         "title": "Weekend Ignition",
         "start": "14:00",
         "end": "18:00",
-        "host": null,
+        "host": "Mike",
         "image": null
       },
       {
         "title": "Saturday Show",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Mike",
         "image": null
       },
       {
@@ -231,24 +231,24 @@ const station = {
         "image": null
       },
       {
-        "title": "Gospel Show",
+        "title": "Brunch Affair",
         "start": "10:00",
         "end": "14:00",
         "host": null,
         "image": null
       },
       {
-        "title": "String Session",
+        "title": "Timeless Classics",
         "start": "14:00",
         "end": "18:00",
-        "host": null,
+        "host": "Duke",
         "image": null
       },
       {
-        "title": "The Duke Show",
+        "title": "Streetwise Reggae",
         "start": "18:00",
         "end": "22:00",
-        "host": null,
+        "host": "Natty Dab",
         "image": null
       },
       {
@@ -275,20 +275,12 @@ const station = {
       "Vibe: Human Calculator (Scrooge McDuck)",
       
     ],
-     [
-      "Ennie Kishiki",
-      "Head Newsroom",
-      "7",
-      "Vibe: Warm and Calm (Lois Lane)",
-      
-    ],
     [
       "Frazy",
       "Programs Manager / Presenter",
       "12",
       "Vibe: Geek 🤓 (Ironman)"
     ],
-    
     [
       "Brie",
       "Presenter",
@@ -310,7 +302,13 @@ const station = {
       
     ],
    
-   
+    [
+      "Ennie Kishiki",
+      "News Editor",
+      "7",
+      "Vibe: Warm and Calm (Lois Lane)",
+      
+    ],
     [
       "Manzi Simfukwe",
       "Journalist",
@@ -325,27 +323,21 @@ const station = {
     ],
     [
       "Veronica Chilufya",
-      "Journalist/Presenter",
-      "5",
+      "Journalist",
+      "8",
       "Vibe: Fashion & Work Focus (Shuri)"
     ],
     [
       "Deborah Mboji",
       "Admin Assistant ",
-      "13",
+      "3",
       "Vibe: Cool Organizer (Captain Marvel)"
     ],
     [
       "Miriam Mutanda Tembo",
       "Office Assistant ",
-      "3",
+      "5",
       "Vibe: Bubbly & Calm (Supergirl)"
-    ],
-     [
-      "Sheena Katema",
-      "Marketing Executive",
-      "8",
-      "Vibe: Nonchalant (invisible woman"
     ]
   ],
   "gallery": {
