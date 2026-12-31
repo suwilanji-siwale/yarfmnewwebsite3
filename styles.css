@@ -357,3 +357,15 @@ dialog::backdrop { background: #110c2ac9; }
   .station-social { margin-top: 51px; }
   .station-social-inner { grid-template-columns: minmax(0, 1fr); }
 }
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #1877F2;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-link:hover {
+  color: #0d5dc7;
+  transform: scale(1.1);
+}
