@@ -333,3 +333,27 @@ dialog::backdrop { background: #110c2ac9; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+
+.station-social { background: var(--paper); margin-top: 75px; }
+.station-social-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 500px);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+.station-social-copy { max-width: 450px; }
+.station-social-copy p { margin-block: 16px 22px; color: var(--muted); }
+.station-social-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+#station-facebook-feed {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+}
+
+@media (max-width: 800px) {
+  .station-social { margin-top: 51px; }
+  .station-social-inner { grid-template-columns: minmax(0, 1fr); }
+}
