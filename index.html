@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="styles.css">
   <script defer src="station.js"></script>
   <script defer src="radio.js"></script>
+  <script defer src="facebook-feed.js"></script>
 </head>
 <body id="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -141,6 +142,26 @@
           </div>
         </div>
         <img src="assets/15.jpg" width="1500" height="914" alt="YAR FM team standing together outdoors" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section station-social" id="station-social" aria-labelledby="station-social-title">
+      <div class="shell station-social-inner">
+        <div class="station-social-copy">
+          <h2 id="station-social-title">YAR FM on Facebook</h2>
+          <p id="station-facebook-help">Scroll or swipe inside the feed to see more posts.</p>
+          <div class="station-social-actions">
+            <a class="button button-violet" id="station-facebook-timeline"
+               href="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fyar89dot7fm&amp;tabs=timeline&amp;width=282&amp;height=720&amp;adapt_container_width=true&amp;show_facepile=false&amp;small_header=true&amp;hide_cover=true"
+               target="_blank" rel="noopener">Open feed in a new tab</a>
+            <a class="text-link" href="https://www.facebook.com/yar89dot7fm">View YAR FM on Facebook</a>
+          </div>
+        </div>
+        <iframe id="station-facebook-feed"
+                title="YAR 89.7 FM Facebook timeline"
+                aria-describedby="station-facebook-help" tabindex="0"
+                width="500" height="720" loading="lazy" hidden
+                allow="encrypted-media; picture-in-picture; fullscreen"></iframe>
       </div>
     </section>
 
